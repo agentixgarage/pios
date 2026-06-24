@@ -91,43 +91,46 @@ Explicitly excluded for Milestone 1. Documented to prevent scope creep.
 
 ## Traceability
 
-Mapped to coarse-granularity phases. Finalized by the roadmapper.
+Finalized by roadmapper. Phase 1 is the MVP walking skeleton (full end-to-end path). Requirements pulled forward from the original proposal are noted.
 
-| Requirement | Phase | Status |
-|-------------|-------|--------|
-| PLT-01 | Phase 1 | Pending |
-| PLT-02 | Phase 1 | Pending |
-| PLT-05 | Phase 1 | Pending |
-| ING-01 | Phase 1 | Pending |
-| ING-02 | Phase 1 | Pending |
-| ING-03 | Phase 1 | Pending |
-| ING-04 | Phase 1 | Pending |
-| ING-05 | Phase 1 | Pending |
-| EXT-01 | Phase 2 | Pending |
-| EXT-02 | Phase 2 | Pending |
-| EXT-03 | Phase 2 | Pending |
-| CLS-01 | Phase 2 | Pending |
-| CLS-02 | Phase 2 | Pending |
-| ENT-01 | Phase 2 | Pending |
-| ENT-02 | Phase 2 | Pending |
-| SRCH-01 | Phase 3 | Pending |
-| SRCH-02 | Phase 3 | Pending |
-| SRCH-03 | Phase 3 | Pending |
-| SRCH-04 | Phase 3 | Pending |
-| SRCH-05 | Phase 3 | Pending |
-| UI-01 | Phase 4 | Pending |
-| UI-02 | Phase 4 | Pending |
-| UI-03 | Phase 4 | Pending |
-| UI-04 | Phase 4 | Pending |
-| UI-05 | Phase 4 | Pending |
-| PLT-03 | Phase 5 | Pending |
-| PLT-04 | Phase 5 | Pending |
+| Requirement | Phase | Notes | Status |
+|-------------|-------|-------|--------|
+| PLT-01 | Phase 1 | Walking Skeleton | Pending |
+| PLT-02 | Phase 1 | Walking Skeleton | Pending |
+| PLT-05 | Phase 1 | Walking Skeleton — packaging proven in week 1 | Pending |
+| ING-01 | Phase 1 | Walking Skeleton | Pending |
+| ING-02 | Phase 1 | Walking Skeleton | Pending |
+| ING-03 | Phase 1 | Walking Skeleton | Pending |
+| ING-04 | Phase 1 | Walking Skeleton | Pending |
+| ING-05 | Phase 1 | Walking Skeleton | Pending |
+| EXT-01 | Phase 1 | Walking Skeleton — PDF/Office text extraction required for FTS5 to be useful | Pending |
+| SRCH-01 | Phase 1 | Walking Skeleton — FTS5 keyword search is the minimum viable search | Pending |
+| UI-01 | Phase 1 | Walking Skeleton — list view is the minimum viable browse UI | Pending |
+| UI-03 | Phase 1 | Walking Skeleton — folder tree sidebar is part of the navigation skeleton | Pending |
+| UI-05 | Phase 1 | Walking Skeleton — dashboard proves end-to-end status visibility | Pending |
+| EXT-02 | Phase 2 | OCR + Intelligence | Pending |
+| EXT-03 | Phase 2 | OCR + Intelligence | Pending |
+| CLS-01 | Phase 2 | OCR + Intelligence | Pending |
+| CLS-02 | Phase 2 | OCR + Intelligence | Pending |
+| ENT-01 | Phase 2 | OCR + Intelligence | Pending |
+| ENT-02 | Phase 2 | OCR + Intelligence | Pending |
+| SRCH-02 | Phase 3 | Semantic + Hybrid Search | Pending |
+| SRCH-03 | Phase 3 | Semantic + Hybrid Search | Pending |
+| SRCH-04 | Phase 3 | Semantic + Hybrid Search | Pending |
+| SRCH-05 | Phase 3 | Semantic + Hybrid Search | Pending |
+| UI-02 | Phase 4 | Full Browse UI | Pending |
+| UI-04 | Phase 4 | Full Browse UI | Pending |
+| PLT-03 | Phase 5 | Privacy + Performance Hardening — verified as a system property, not assumed | Pending |
+| PLT-04 | Phase 5 | Privacy + Performance Hardening — memory budget verified under load | Pending |
 
 **Coverage:**
 - v1 requirements: 27 total
 - Mapped to phases: 27
 - Unmapped: 0 ✓
 
+**Phase 1 pull-forward rationale (vs. original proposal):**
+EXT-01, SRCH-01, UI-01, UI-03, UI-05 were originally proposed in later phases. They are pulled into Phase 1 to satisfy the PROJECT_MODE=mvp walking skeleton requirement — without text extraction, keyword search, and a minimal browse UI, Phase 1 does not deliver a usable end-to-end capability. These are the thinnest slices of each concern that make the skeleton runnable.
+
 ---
 *Requirements defined: 2026-06-24*
-*Last updated: 2026-06-24 after initial definition*
+*Last updated: 2026-06-24 — traceability finalized by roadmapper; Phase 1 pull-forward documented*
